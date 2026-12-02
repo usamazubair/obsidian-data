@@ -13,9 +13,9 @@ step: 2
 - `status: pending` = still to audit. Pending people come first.
 - `status: already_submitted` = audited in an earlier month. Shown only when there are not enough pending people to reach the minimum. Show its `label`.
 - Anyone audited **this month** is hidden.
-- Full rule: [[Picker Rotation]].
+- Full rule: [[Projects/TMAPP/UnileverFeatures/Retail Audit Feature/Knowledge/Picker Rotation]].
 
-**Next:** [[S3 Enter Name]]
+**Next:** [[Projects/TMAPP/UnileverFeatures/Retail Audit Feature/Screens/S3 Enter Name]]
 
 ## My notes
 - 

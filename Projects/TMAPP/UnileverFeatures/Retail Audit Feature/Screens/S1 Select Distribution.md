@@ -11,11 +11,11 @@ step: 1
 **API:** [[API Picker]] with `distributionCode`.
 
 ## Logic
-- If `isOpen` is false, the audit is blocked. See [[Audit Window]].
+- If `isOpen` is false, the audit is blocked. See [[Projects/TMAPP/UnileverFeatures/Retail Audit Feature/Knowledge/Audit Window]].
 - Show `required` (audits needed this month) and `auditedCount` (done so far).
 - `coverageMet: true` means this distribution already has enough audits this month.
 
-**Next:** [[S2 Pick Person]]
+**Next:** [[Projects/TMAPP/UnileverFeatures/Retail Audit Feature/Screens/S2 Pick Person]]
 
 ## My notes
 - 
