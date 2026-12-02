@@ -20,7 +20,7 @@ Everything [[API Submit]] checks, in order. Any failure = 400 with `message`.
 11. Person is on payroll for this TM + distribution, with the same role and payroll name.
 12. Person is allowed by [[Projects/TMAPP/UnileverFeatures/Retail Audit Feature/Knowledge/Picker Rotation]].
 
-Then the submission is saved with `isValidate: false` for the [[Report Cron]].
+Then the submission is saved with `isValidate: false` for the [[Projects/TMAPP/UnileverFeatures/Retail Audit Feature/Report Cron]].
 
 ## My notes
 - 

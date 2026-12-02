@@ -8,7 +8,7 @@ step: 5
 
 **When:** only if driving_license is Yes or Learner.
 
-**API:** [[API Validate Licence]]. Sends the licence photo, `payrollName` and `responses`.
+**API:** [[Projects/TMAPP/UnileverFeatures/Retail Audit Feature/APIS/API Validate Licence]]. Sends the licence photo, `payrollName` and `responses`.
 
 ## Logic
 - Server reads the card and decides pass or fail. Full rule: [[Projects/TMAPP/UnileverFeatures/Retail Audit Feature/Knowledge/Licence Validation]].

@@ -5,7 +5,7 @@ tags: [retail-audit, logic]
 ---
 # Licence Validation
 
-Runs in [[API Validate Licence]]. OCR = EasyOCR (local server, port 5055).
+Runs in [[Projects/TMAPP/UnileverFeatures/Retail Audit Feature/APIS/API Validate Licence]]. OCR = EasyOCR (local server, port 5055).
 
 ## Order
 1. **Card kind.** Read from the photo. Must match the answer in `responses`: Yes = driving licence, Learner = learner permit. Wrong kind → error.

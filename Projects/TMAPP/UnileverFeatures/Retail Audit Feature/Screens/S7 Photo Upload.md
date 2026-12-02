@@ -8,7 +8,7 @@ step: 7
 
 **When:** right after submit.
 
-**API:** [[API Upload Photos]]. All 5 photos in one call.
+**API:** [[Projects/TMAPP/UnileverFeatures/Retail Audit Feature/APIS/API Upload Photos]]. All 5 photos in one call.
 
 ## Logic
 - Each file is paired with `{questionId, subQuestionId}` in the same order.
