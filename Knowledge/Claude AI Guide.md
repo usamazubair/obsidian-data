@@ -14,4 +14,7 @@
 	1. General => Instructions (This will remember in every chatt)
 	2. Import memory => Import memory from other AI providers go to Memory => Import memory from other AI providers.
 6. Memory => Search and reference chats  (enabled it)
-7. Connectors => Add plus button on the chat and add connectors. It will automatically 
+7. Connectors => Add plus button on the chat and add connectors. It will automatically do some stuff that you told it.
+8. Skills => Click customize click browse in skills page, I can also search for skill
+9. Cowork => Change from Chat to Cowork => claude can only read and write the files that you choose to connect 
+10. Scheduled => Inside a cowork you scheduled a task and claude can work automatically 
