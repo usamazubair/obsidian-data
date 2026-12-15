@@ -10,4 +10,8 @@
 	1. Claude can do a deep search too when click on plus and you can click on the Web Search 
 4. Research
 	1. Claude can do a research too when click on the + and you can select the research option in the dropdown in plus option and claude can do a research on it. (It uses the limits faster that normal chatting)
-5. 
+5. Claude Remember You
+	1. General => Instructions (This will remember in every chatt)
+	2. Import memory => Import memory from other AI providers go to Memory => Import memory from other AI providers.
+6. Memory => Search and reference chats  (enabled it)
+7. Connectors => Add plus button on the chat and add connectors. It will automatically 
